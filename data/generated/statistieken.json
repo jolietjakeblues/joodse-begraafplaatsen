@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-10-19",
+ "gegenereerd": "2026-12-15",
  "provincies_op_kaart": [
   "Drenthe",
   "Flevoland",
@@ -623,7 +623,7 @@
   ]
  },
  "herbegravingen": {
-  "lijnen": 35,
+  "lijnen": 36,
   "bestemmingen": 29,
   "meeste_ontvangen": [
    {
@@ -644,6 +644,13 @@
     "id": "jb-loc-366",
     "naam": "Joodse Begraafplaats op Algemene Begraafplaats",
     "plaats": "Leerdam",
+    "status": "in_gebruik",
+    "aantal": 2
+   },
+   {
+    "id": "jb-loc-4099",
+    "naam": "Huis der Levenden",
+    "plaats": "Nijmegen",
     "status": "in_gebruik",
     "aantal": 2
    },
